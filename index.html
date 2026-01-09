@@ -1,15 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- HEAD -->
 <head>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  
   <title>Festivite</title>
-
+  
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <!-- STYLES -->
   <link rel="stylesheet" href="styles/index.css">
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Leckerli+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
 </head>
+<!-- BODY -->
 <body>
+  <!-- MAIN -->
+  <main>
+    <div class="main-container">
+      <!-- FORM -->
+      <form action="">
+        <!-- TÍTULO FORM -->
+            <h2>Crie seu convite</h2>
+
+        <fieldset class="event-form grid">
+          <!-- INFORMAÇÕES DO EVENTO -->
+          <legend>
+            <svg width="32" height="32" viewBox="0 0 32 32" 
+            fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M10.6667 1.66675C11.219 1.66675 11.6667 2.11446 11.6667 2.66675V4.33341H20.3333V2.66675C20.3333 2.11446 20.781 1.66675 21.3333 1.66675C21.8856 1.66675 22.3333 2.11446 22.3333 2.66675V4.33341H25.3333C27.3584 4.33341 29 5.97504 29 8.00008V26.6667C29 28.6918 27.3584 30.3334 25.3333 30.3334H6.66667C4.64162 30.3334 3 28.6918 3 26.6667V8.00008C3 5.97504 4.64162 4.33341 6.66667 4.33341H9.66667V2.66675C9.66667 2.11446 10.1144 1.66675 10.6667 1.66675ZM9.66667 6.33341H6.66667C5.74619 6.33341 5 7.07961 5 8.00008V12.3334H27V8.00008C27 7.07961 26.2538 6.33341 25.3333 6.33341H22.3333V8.00008C22.3333 8.55237 21.8856 9.00008 21.3333 9.00008C20.781 9.00008 20.3333 8.55237 20.3333 8.00008V6.33341H11.6667V8.00008C11.6667 8.55237 11.219 9.00008 10.6667 9.00008C10.1144 9.00008 9.66667 8.55237 9.66667 8.00008V6.33341ZM27 14.3334H5V26.6667C5 27.5872 5.74619 28.3334 6.66667 28.3334H25.3333C26.2538 28.3334 27 27.5872 27 26.6667V14.3334Z" fill="white"/>
+              </svg>
+            Sobre o evento
+          </legend>
+
+          <section class="form-inner-wrapper">
+            <!-- TÍTULO DO EVENTO -->
+            <div class="input-wrapper">
+              <label for="title"> Titulo </label>
+              <input class="input-wrapper" type="text" id="title" name="title" placeholder="Nome do evento" required>
+            </div>
+            <!-- DATA E HORA -->
+            <div class="data-time-wrapper grid grid-columns-2">
+              <!-- DATA E HORA DO INICIO -->
+              <div class="input-wrapper">
+                <label for="event-init"> Inicio </label>
+                <input class="input-wrapper" type="datetime-local" id="event-init" name="event-init" required>
+              </div>
+              <!-- DATA E HORA DO FIM -->
+              <div class="input-wrapper">
+                <label for="event-end"> Fim </label>
+                <input class="input-wrapper" type="datetime-local" id="event-end" name="event-end" required>
+              </div>
+              <!-- FIM DATETIME-LOCAL -->
+            </div>
+            <!-- TIPO DE EVENTO E ENDEREÇO -->
+            <div class="event-local grid grid-columns-2">
+              
+              <div class="actions-wrapper grid grid-columns-2">
+                <!-- BOTÕES TIPO DE EVENTO -->
+                <div class="radio-inner">
+                  <input type="radio" class="local-btn">
+                  <label for="local-btn"> Presencial </label>
+                </div>
+
+                <div class="radio-inner">
+                  <input type="radio" class="online-btn">
+                  <label for="online-btn"> Online </label>
+                </div>
+
+              </div>
+              <!-- ENDEREÇO DO EVENTO -->
+              <div class="input-wrapper">
+              <label for="event-location"> Endereço do evento </label>
+              <input class="input-wrapper" type="text" id="event-location" name="event-location" placeholder="Ex: Rua das Flores, 123" required>
+              </div>
+            </div>
+            <!-- DESCRIÇÃO -->
+            <div class="textarea-wrapper">
+              <label for="event-description"> Descrição </label>
+              <textarea class="input-wrapper" id="event-description" name="event-description" placeholder="Descreva seu evento..." required></textarea>
+          </div>
+        </section>
+
+        </fieldset>
+      </form>
+    </div>
+  </main>
   
 </body>
 </html>

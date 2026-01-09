@@ -1,0 +1,12 @@
+input, textarea {
+  width: 100%;
+  border-radius: 0.5rem;
+  background-color: var(--input-base);
+  border: 0.125rem solid var(--input-stroke);
+  color: var(--input-placeholder);
+}
+
+.input-wrapper {
+  line-height: 4rem ;
+  display: grid;
+}
