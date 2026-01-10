@@ -1,0 +1,40 @@
+.actions-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: .5rem;
+  padding: .25rem;
+}
+
+.radio-inner {
+  font: 400 0.875rem/1.25 var(--ff-body);
+
+  display: flex;
+  height: 2.5rem;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+
+  background-color: var(--input-base);
+  border-radius: 4px;
+  
+  cursor: pointer; 
+  transition: all 0.2s;
+
+  & svg {
+    width: 1rem;
+    aspect-ratio: 1/1;
+  }
+
+}
+
+.radio-inner input[type="radio"] {
+  display: none;
+}
+
+.radio-inner input[type="radio"]:checked {
+  background: var(--shape-button);
+}
+
+.radio-inner:has(input:checked) svg {
+  fill: var(--brand-mid);
+}

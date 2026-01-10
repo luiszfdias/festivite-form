@@ -49,22 +49,21 @@ body {
   background-color: var(--shape-background);
   font:400 0.875rem/1.6 var(--ff-body);
   color: var(--text-body);
+  align-items: start;
 }
 
-.flex {
-  display: flex;
-}
-
-.flex-1 {
-  flex: 1;
-}
-
-.flex-2 {
-  flex: 2;
+h2 {
+  font:700 1.75rem/1.3 var(--ff-heading);
+  color: var(--text-heading);
+  margin-bottom: 2rem;
 }
 
 .grid {
   display: grid;
+}
+
+.grid-columns-1 {
+  grid-template-columns: repeat(1, 1fr);
 }
 
 .grid-columns-2 {
