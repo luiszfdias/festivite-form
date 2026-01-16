@@ -24,20 +24,23 @@
   /* Feedback */
   --danger: #FF5959;
 
+  /* ======= DARK MODE =======*/
   /* Input */
-  --input-base: #1C1F21;
-  --input-stroke: #363B40;
-  --input-placeholder: #869198;
+  --input-base-dark: #1C1F21;
+  --input-stroke-dark: #363B40;
+  --input-placeholder-dark: #869198;
 
   /* Shape */
-  --shape-background: #131516;
-  --shape-body: #212427;
-  --shape-button: #2D3136;
-  --shape-hover: #383D42;
+  --shape-background-dark: #131516;
+  --shape-body-dark: #212427;
+  --shape-button-dark: #2D3136;
+  --shape-hover-dark: #383D42;
 
   /* Text */
-  --text-body: #C8CDD0;
-  --text-heading: #F9F9F9;
+  --text-body-dark: #C8CDD0;
+  --text-heading-dark: #F9F9F9;
+
+  /* ======= END DARK MODE =======*/
 
   /* Font Families */
   --ff-logo: 'Leckerli One', cursive;
@@ -45,16 +48,36 @@
   --ff-body: 'Open Sans', sans-serif;
 }
 
+/* ======= LIGHT MODE =======*/
+body.light-mode {
+  /* Input Light */
+  --input-base-light: #FFFFFF;
+  --input-stroke-light: #7d7e80;
+  --input-placeholder-light: #6B7280;
+
+ /* Shape Light */
+  --shape-background-light: #F9F9F9;
+  --shape-body-light: #FFFFFF;
+  --shape-button-light: #E6E6E6;
+  --shape-hover-light: #DADADA;
+
+  /* Text Light */
+  --text-body-light: rgba(0, 0, 0, 0.712);
+  --text-heading-light: #181818;
+
+}
+/* ======= END LIGHT MODE =======*/
+
 body {
-  background-color: var(--shape-background);
+  background-color: var(--shape-background-dark);
   font:400 0.875rem/1.6 var(--ff-body);
-  color: var(--text-body);
+  color: var(--text-body-dark);
   align-items: start;
 }
 
 h2 {
   font:700 1.75rem/1.3 var(--ff-heading);
-  color: var(--text-heading);
+  color: var(--text-heading-dark);
   margin-bottom: 2rem;
 }
 

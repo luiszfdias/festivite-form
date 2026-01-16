@@ -1,0 +1,19 @@
+.color-option {
+  display: grid;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.color-option:hover {
+  transform: scale(1.1);
+}
+
+.color-option.active {
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 2px #131516;
+}

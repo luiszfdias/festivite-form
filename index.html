@@ -19,7 +19,7 @@
 
 </head>
 <!-- BODY -->
-<body>
+<body .class="dark-mode">
   <!-- MAIN -->
   <main>
     <div class="main-container">
@@ -112,12 +112,13 @@
             Personalização
           </legend>
 
-          <section>
+          <section class="invit-custom grid">
             <!-- COR DE FUNDO -->
             <div class="input-wrapper">
-              <label for="bg-color"> Cor de fundo </label>
-              <input type="color" id="bg-color" name="bg-color" value="#ffffff">
+              <label>Cor de fundo</label>
+              <div class="color-options grid" id="colorOptions"></div>
             </div>
+
             <!-- TIPO DE EVENTO -->
             <div class="input-wrapper">
               <ul>
@@ -185,17 +186,21 @@
             </div>
 
             <!-- BOTÃO TOOGLE MODE -->
-            <div class="input-wrapper toggle-mode-wrapper">
-              <label for="toggle-mode"> Modo escuro </label>
-              <input type="checkbox" id="toggle-mode" name="toggle-mode">
-            </div>
+            <label for="toggle-mode"> 
+              <button type="button" class="toggle-button">
+                <span></span>
+              </button> 
+              Modo escuro 
+            </label>
+              
+
             <!-- UPLOAD DE CAPA DO EVENTO -->
-            <div class="dropzone">1
+            <div class="dropzone"> 
               <label for="bg-image"> Imagem de fundo </label>
               <input type="file" id="bg-image"
                name="bg-image" accept="image/*">
             </div>
-
+          
           </section>
         </fieldset>
 
@@ -203,5 +208,6 @@
     </div>
   </main>
   
+  <script src="script.js"></script>
 </body>
 </html>

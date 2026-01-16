@@ -1,0 +1,25 @@
+.toggle-button {
+  display: flex;
+
+  height: 2rem;
+  width: 4rem;
+  border-radius: 9999px;
+  border: 1px solid var(--input-stroke-dark);
+
+  background-color: var(--shape-button-dark);
+  cursor: pointer;
+
+  
+  
+
+  & span {
+      display: inline-block;
+      background-color: var(--input-stroke-dark);
+      
+      width: 1.5rem;
+      aspect-ratio: 1/1;
+      margin: .25rem;
+      border-radius: 9999px;
+  }
+
+  }
