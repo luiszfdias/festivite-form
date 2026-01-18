@@ -19,9 +19,10 @@ fieldset {
 legend {
   position: relative;
   font: 800 1.125rem var(--ff-heading);
-  color: var(--text-heading-dark);
+  color: var(--text-heading);
 
   padding:2.5rem 5rem;
+  
   & svg {
     position: absolute;
     top: 50%;

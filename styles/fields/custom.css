@@ -1,21 +1,7 @@
-.color-option {
-  display: grid;
-  width: 1.75rem;
-  height: 1.75rem;
-  border-radius: 9999px;
-  border: 2px solid transparent;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  position: relative;
-}
-
-.color-option:hover {
-  transform: scale(1.1);
-}
-
-.color-option.active {
-  border: 3px solid #fff;
-  box-shadow: 0 0 0 2px #131516;
+ 
+ 
+.theme-option input {
+  display: none;
 }
 
 .event-type-options {
@@ -32,15 +18,17 @@ li {
   align-items: center;
   width: 8.375rem;
   height: 6.45rem;
-  border: 1px solid var(--input-stroke-dark);
+  border: 1px solid var(--input-stroke);
   list-style: none;
 
   & img {
-    padding: .25rem;
+    padding: 4px 4px 0 4px;
     height: 4rem;
   }
 
   & label {
+    display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
   }
