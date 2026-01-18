@@ -93,3 +93,8 @@ h2 {
   grid-template-columns: repeat(2, 1fr);
   gap: 2rem;
 }
+
+.grid-columns-3 {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}

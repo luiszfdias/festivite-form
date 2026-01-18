@@ -1,9 +1,9 @@
 input, textarea {
   width: 100%;
   border-radius: 0.5rem;
-  background-color: var(--input-base);
-  border: 0.125rem solid var(--input-stroke);
-  color: var(--input-placeholder);
+  background-color: var(--input-base-dark);
+  border: 0.125rem solid var(--input-stroke-dark);
+  color: var(--input-placeholder-dark);
 }
 
 .input-wrapper {
