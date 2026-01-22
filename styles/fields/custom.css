@@ -11,6 +11,29 @@
 
  
 }
+.color-options {
+  display: flex; /* Deixa inline */
+  gap: 10px;
+}
+
+.color-bg-option {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%; /* Faz o círculo */
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+/* Esconde o rádio padrão */
+.color-bg-option input {
+  display: none;
+}
+
+/* Adiciona uma borda quando for selecionado */
+.color-bg-option:has(input:checked) {
+  border-color: #000;
+  transform: scale(1.1);
+}
 
 li {
   display: flex;
@@ -18,8 +41,11 @@ li {
   align-items: center;
   width: 8.375rem;
   height: 6.45rem;
-  border: 1px solid var(--input-stroke);
+  background-color: var(--input-stroke);
+  border-radius: 8px;
   list-style: none;
+  overflow: hidden;
+  opacity: 0.9;
 
   & img {
     padding: 4px 4px 0 4px;

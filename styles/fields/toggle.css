@@ -36,7 +36,7 @@
     animation: slide-back 0.3s;
 }
 
-@keyframes slide-in {
+@keyframes slide-back {
   from {
     left: 0;
   }
@@ -45,7 +45,7 @@
   }
 }
 
-@keyframes slide-back {
+@keyframes slide-in {
   from {
     left: 50%;
   }
