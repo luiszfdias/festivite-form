@@ -5,15 +5,14 @@ form {
   height: 100%;
   margin: auto;
   padding: 5rem 0;
-  
-
+  transition: background-color 0.3s ease;
   
 }
 
 fieldset {
+  background-color: var(--shape-background);
   border: none;
-
-
+  transition: background-color 0.3s ease;
 }
 
 legend {

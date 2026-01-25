@@ -1,3 +1,9 @@
+#toggle-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .toggle-button { 
   display: flex;
   position: relative;
@@ -27,15 +33,22 @@
 
 }
 
+#toggle-p {
+  white-space: nowrap;
+}
+/* Acrescenta dark mode ao botão*/
 #switch {
   position: relative;
-  animation: slide-in 0.3s forwards;
+  animation: slide-in 0.3s;
 }
-
+/* Modo claro ao botão*/
 .light-mode #switch {
-    animation: slide-back 0.3s;
+    animation: slide-back 0.3s forwards;
 }
 
+
+/* Animations */
+/*Faz o botão de toggle deslizar da esquerda para a direita*/
 @keyframes slide-back {
   from {
     left: 0;
@@ -45,6 +58,7 @@
   }
 }
 
+/*Faz o botão de toggle deslizar da direita para a esquerda*/
 @keyframes slide-in {
   from {
     left: 50%;

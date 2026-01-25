@@ -4,6 +4,7 @@ input, textarea {
   background-color: var(--input-base);
   border: 0.125rem solid var(--input-stroke);
   color: var(--input-placeholder);
+  padding-left: 1rem;
 }
 
 .input-wrapper {

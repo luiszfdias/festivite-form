@@ -1,7 +1,8 @@
- 
- 
-.theme-option input {
-  display: none;
+.theme-option{ 
+  cursor: pointer;
+  & input {
+    display: none;
+  }
 }
 
 .event-type-options {
@@ -17,6 +18,7 @@
 }
 
 .color-bg-option {
+  display: flex;
   width: 30px;
   height: 30px;
   border-radius: 50%; /* Faz o círculo */
@@ -31,7 +33,7 @@
 
 /* Adiciona uma borda quando for selecionado */
 .color-bg-option:has(input:checked) {
-  border-color: #000;
+  border-color:  var(--brand-dark);
   transform: scale(1.1);
 }
 
@@ -59,3 +61,4 @@ li {
     justify-content: center;
   }
 }
+

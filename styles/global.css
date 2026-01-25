@@ -87,3 +87,15 @@ h2 {
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
 }
+
+.flex {
+  display: flex;
+}
+
+.flex-1 {
+  flex: 1;
+} 
+
+.flex-2 {
+  flex: 2;
+}
