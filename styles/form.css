@@ -10,7 +10,7 @@ form {
 }
 
 fieldset {
-  background-color: var(--shape-background);
+  background-color: var(--shape-body);
   border: none;
   transition: background-color 0.3s ease;
 }

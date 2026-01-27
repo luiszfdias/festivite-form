@@ -17,9 +17,6 @@
   background-color: var(--shape-button);
   cursor: pointer;
 
-  
-  
-
   & span {
       position: relative;
       display: inline-block;
@@ -32,7 +29,7 @@
   }
 
 }
-
+/* Garante que p "modo claro/escuro não quebre a linha" */
 #toggle-p {
   white-space: nowrap;
 }

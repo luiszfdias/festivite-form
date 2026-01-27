@@ -1,9 +1,10 @@
+/* Envio foto do evento*/
 .dropzone {
   display: flex;
   align-items: center;
   gap: 12px;
   position: relative;
-
+/* Oculta o estilo de input padrão e faz com que toda a caixa seja clicável */
   & input {
     position: absolute;
     inset: 0;
@@ -12,7 +13,7 @@
     width: 100%;
     height: 100%;
   }
-
+/* Botão de select para enviar foto */
   & .dropzone-button {
     position: relative;
     display: flex;
@@ -31,6 +32,7 @@
     cursor: pointer;
     transition: all 0.2s;
 
+    /* icone e upload do botão */
     & svg {
       width: 16px;
       height: 16px;
@@ -42,7 +44,7 @@
       color: var(--brand-dark);
     }
   }
-
+  /* impede quebra de linha no texto */
   & p {
     margin: 0;
     white-space: nowrap;

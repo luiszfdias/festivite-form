@@ -6,6 +6,7 @@
   padding: .25rem;
 
   background-color: var(--input-base);
+  border: 0.125rem solid var(--input-stroke);
   border-radius: .5rem;
 }
 
