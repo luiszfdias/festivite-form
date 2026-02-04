@@ -1,5 +1,7 @@
 #app {
-    grid-template-columns: 32.75%  67.25%;
+    grid-template-columns: 32.75%  66.25%;
+    padding: 1rem;
+    gap: 1rem;
   
 }
 

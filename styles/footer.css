@@ -9,7 +9,7 @@ footer {
 /* ======= SUBMIT BUTTON =======*/
 .submit-btn {
   display: flex;
-  align-items: end;
+  align-self: end;
 }
   
 #create-invite-btn {

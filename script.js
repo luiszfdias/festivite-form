@@ -1,7 +1,11 @@
+const formColor = document.querySelectorAll('form, fieldset');
+const form = document.querySelector('form');
+const required = document.querySelectorAll("[required]");
 const colorContainer = document.querySelector(".color-options");
 const toggleBtn = document.getElementById('toggle-mode');
-const formColor = document.querySelectorAll('form, fieldset');
+const submitBtn = document.querySelector('#create-invite-btn');
 
+// Adiciona evento de mudança ao container de opções de cor
 colorContainer.addEventListener("change", (event) => {
     // Verifica se o input foi alvo(target) que contem o name bg-color foi ticado
     if (event.target.name === "bg-color") {
@@ -27,5 +31,6 @@ toggleBtn.addEventListener('click', () => {
         toggleText.textContent = 'Modo escuro';
     }
 });
+
 
 
