@@ -16,6 +16,7 @@
 
   background-color: var(--shape-button);
   cursor: pointer;
+  transition: all 0.2s ease;
 
   & span {
       position: relative;
@@ -26,6 +27,23 @@
       aspect-ratio: 1/1;
       margin: .25rem;
       border-radius: 9999px;
+      transition: background-color 0.2s ease;
+  }
+
+  /* Estados hover e focus */
+  &:hover {
+    background-color: var(--shape-hover);
+    border-color: var(--brand-mid);
+  }
+
+  &:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 3px rgba(89, 178, 255, 0.1);
+    outline: none;
+  }
+
+  &:hover span {
+    background-color: var(--brand-mid);
   }
 
 }

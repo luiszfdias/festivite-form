@@ -24,6 +24,7 @@
   border-radius: 50%; /* Faz o círculo */
   cursor: pointer;
   border: 2px solid transparent;
+  transition: all 0.2s ease;
 }
 
 /* Esconde o rádio padrão */
@@ -31,9 +32,20 @@
   display: none;
 }
 
+/* Estados hover e focus */
+.color-bg-option:hover {
+  border-color: var(--brand-mid);
+  transform: scale(1.05);
+}
+
+.color-bg-option:focus-within {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(89, 178, 255, 0.1);
+}
+
 /* Adiciona uma borda quando for selecionado */
 .color-bg-option:has(input:checked) {
-  border-color:  var(--brand-dark);
+  border-color: var(--brand-dark);
   transform: scale(1.1);
 }
 
